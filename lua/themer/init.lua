@@ -37,7 +37,12 @@ local function validate(cfg)
 	for key, kind in pairs({ palette_variant = "palettes", highlights_variant = "highlights" }) do
 		if not utils.exists(kind, cfg[key]) then
 			vim.notify(
-				string.format("themer: unknown %s %q (available: %s)", key, cfg[key], table.concat(utils.list(kind), ", ")),
+				string.format(
+					"themer: unknown %s %q (available: %s)",
+					key,
+					cfg[key],
+					table.concat(utils.list(kind), ", ")
+				),
 				vim.log.levels.ERROR
 			)
 			return false
@@ -76,8 +81,22 @@ function M.build(cfg)
 
 	local terminal = {}
 	for _, slot in ipairs({
-		"base00", "base08", "base0B", "base0A", "base0D", "base0E", "base0C", "base05",
-		"base03", "base12", "base14", "base13", "base16", "base17", "base15", "base07",
+		"base00",
+		"base08",
+		"base0B",
+		"base0A",
+		"base0D",
+		"base0E",
+		"base0C",
+		"base05",
+		"base03",
+		"base12",
+		"base14",
+		"base13",
+		"base16",
+		"base17",
+		"base15",
+		"base07",
 	}) do
 		terminal[#terminal + 1] = c[slot]
 	end

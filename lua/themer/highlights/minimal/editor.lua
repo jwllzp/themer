@@ -1,5 +1,3 @@
-local u = require("themer.utils")
-
 -- Modelled on Neovim's built-in default colorscheme: grey UI, colour used sparingly.
 return function(c, o)
 	local bg = o.transparent and c.none or c.bg
@@ -34,7 +32,7 @@ return function(c, o)
 		Question = { fg = c.cyan },
 		Title = { fg = c.fg, bold = true },
 		Visual = { bg = c.surface },
-		Search = { fg = c.fg_bright, bg = u.blend(c.yellow, c.bg, 0.35) },
+		Search = { fg = c.yellow, bg = c.surface },
 		CurSearch = { fg = c.bg_darker, bg = c.yellow },
 		IncSearch = { link = "CurSearch" },
 		Substitute = { link = "Search" },
@@ -55,10 +53,10 @@ return function(c, o)
 		SpellCap = { sp = c.yellow, undercurl = true },
 		SpellLocal = { sp = c.green, undercurl = true },
 		SpellRare = { sp = c.cyan, undercurl = true },
-		DiffAdd = { fg = c.fg_bright, bg = u.blend(c.green, c.bg, 0.25) },
+		DiffAdd = { fg = c.green, bg = c.bg_alt },
 		DiffChange = { fg = c.fg_bright, bg = c.surface },
 		DiffDelete = { fg = c.red, bold = true },
-		DiffText = { fg = c.fg_bright, bg = u.blend(c.cyan, c.bg, 0.35) },
+		DiffText = { fg = c.bg, bg = c.cyan },
 		Added = { fg = c.green },
 		Changed = { fg = c.cyan },
 		Removed = { fg = c.red },
