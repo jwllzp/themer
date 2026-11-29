@@ -1,8 +1,8 @@
 return function(c, o)
-	local float = o.transparent and c.none or c.bg_darker
+	local bg = o.transparent and c.none or c.bg
 	return {
-		TelescopeNormal = { fg = c.fg, bg = float },
-		TelescopeBorder = { fg = c.surface, bg = float },
+		TelescopeNormal = { fg = c.fg, bg = bg },
+		TelescopeBorder = { fg = c.surface, bg = bg },
 		TelescopeTitle = { fg = c.fg, bold = true },
 		TelescopePromptPrefix = { fg = c.cyan },
 		TelescopeSelection = { bg = c.bg_alt },

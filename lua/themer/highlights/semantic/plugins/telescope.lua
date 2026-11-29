@@ -1,7 +1,7 @@
 return function(c, o)
 	return vim.tbl_extend("force", require("themer.highlights.default.plugins.telescope")(c, o), {
-		TelescopeBorder = { fg = c.surface, bg = o.transparent and c.none or c.bg_dark },
-		TelescopePromptBorder = { fg = c.surface, bg = o.transparent and c.none or c.bg_dark },
+		TelescopeBorder = { fg = c.surface, bg = o.transparent and c.none or c.bg },
+		TelescopePromptBorder = { fg = c.surface, bg = o.transparent and c.none or c.bg },
 		TelescopeTitle = { fg = c.fg_bright, bold = true },
 		TelescopePromptTitle = { fg = c.fg_bright, bold = true },
 		TelescopeResultsTitle = { fg = c.fg_bright, bold = true },
