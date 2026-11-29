@@ -1,7 +1,7 @@
 return function(c, _)
 	return {
-		OilDir = { fg = c.blue, bold = true },
-		OilDirIcon = { fg = c.blue },
+		OilDir = { fg = c.magenta, bold = true },
+		OilDirIcon = { fg = c.magenta },
 		OilDirHidden = { fg = c.comment, bold = true },
 		OilFile = { fg = c.fg },
 		OilFileHidden = { fg = c.comment },
@@ -11,7 +11,7 @@ return function(c, _)
 		OilLinkTarget = { fg = c.comment, italic = true },
 		OilOrphanLink = { fg = c.red },
 		OilOrphanLinkTarget = { fg = c.red, italic = true },
-		OilSocket = { fg = c.magenta },
+		OilSocket = { fg = c.bright_magenta },
 		OilCreate = { fg = c.green, bold = true },
 		OilDelete = { fg = c.red, bold = true },
 		OilMove = { fg = c.yellow, bold = true },
