@@ -1,11 +1,11 @@
 return function(c, o)
-	local float = o.transparent and c.none or c.bg_dark
+	local bg = o.transparent and c.none or c.bg
 	return {
-		TelescopeNormal = { fg = c.fg, bg = float },
-		TelescopeBorder = { fg = c.blue, bg = float },
+		TelescopeNormal = { fg = c.fg, bg = bg },
+		TelescopeBorder = { fg = c.blue, bg = bg },
 		TelescopeTitle = { fg = c.bg_dark, bg = c.blue, bold = true },
-		TelescopePromptNormal = { fg = c.fg, bg = float },
-		TelescopePromptBorder = { fg = c.blue, bg = float },
+		TelescopePromptNormal = { fg = c.fg, bg = bg },
+		TelescopePromptBorder = { fg = c.blue, bg = bg },
 		TelescopePromptTitle = { fg = c.bg_dark, bg = c.red, bold = true },
 		TelescopePromptPrefix = { fg = c.brown },
 		TelescopePromptCounter = { fg = c.comment },

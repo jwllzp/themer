@@ -1,8 +1,6 @@
-local u = require("themer.utils")
-
 return function(c, o)
 	local function vt(color)
-		return { fg = color, bg = o.transparent and c.none or u.blend(color, c.bg, 0.1) }
+		return { fg = color, bg = o.transparent and c.none or c.bg_alt }
 	end
 	local levels = { Error = c.red, Warn = c.yellow, Info = c.bright_cyan, Hint = c.cyan, Ok = c.green }
 
@@ -11,7 +9,7 @@ return function(c, o)
 		LspReferenceRead = { bg = c.surface },
 		LspReferenceWrite = { bg = c.surface },
 		LspReferenceTarget = { link = "LspReferenceText" },
-		LspInlayHint = { fg = c.comment, bg = o.transparent and c.none or u.blend(c.bg_alt, c.bg, 0.64) },
+		LspInlayHint = { fg = c.comment, bg = o.transparent and c.none or c.bg_alt },
 		LspCodeLens = { fg = c.comment },
 		LspCodeLensSeparator = { link = "LspCodeLens" },
 		LspSignatureActiveParameter = { bg = c.bg_alt, bold = true },

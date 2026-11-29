@@ -63,29 +63,6 @@ M.aliases = {
 
 -- ── colors ──────────────────────────────────────────────────────────────────
 
-local function rgb(hex)
-	hex = hex:gsub("#", "")
-	return tonumber(hex:sub(1, 2), 16), tonumber(hex:sub(3, 4), 16), tonumber(hex:sub(5, 6), 16)
-end
-
---- Mix `fg` over `bg`; alpha 1 = fg, 0 = bg.
-function M.blend(fg, bg, alpha)
-	local r1, g1, b1 = rgb(fg)
-	local r2, g2, b2 = rgb(bg)
-	local function mix(a, b)
-		return math.floor(math.min(math.max(a * alpha + b * (1 - alpha), 0), 255) + 0.5)
-	end
-	return string.format("#%02X%02X%02X", mix(r1, r2), mix(g1, g2), mix(b1, b2))
-end
-
-function M.darken(hex, amount)
-	return M.blend(hex, "#000000", 1 - amount)
-end
-
-function M.lighten(hex, amount)
-	return M.blend(hex, "#FFFFFF", 1 - amount)
-end
-
 function M.is_hex(v)
 	return type(v) == "string" and v:match("^#%x%x%x%x%x%x$") ~= nil
 end

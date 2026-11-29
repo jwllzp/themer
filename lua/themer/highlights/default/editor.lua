@@ -1,5 +1,3 @@
-local u = require("themer.utils")
-
 -- Catppuccin-style UI. Slot mapping: base→bg, mantle→bg_dark, crust→bg_darker,
 -- surface0→bg_alt, surface1→surface, overlay→comment/fg_dim, lavender→bright_blue.
 return function(c, o)
@@ -18,7 +16,7 @@ return function(c, o)
 		lCursor = { link = "Cursor" },
 		CursorIM = { link = "Cursor" },
 		CursorColumn = { bg = c.bg_dark },
-		CursorLine = { bg = u.blend(c.bg_alt, c.bg, 0.7) },
+		CursorLine = { bg = c.bg_alt },
 		CursorLineNr = { fg = c.bright_blue },
 		LineNr = { fg = c.surface },
 		Directory = { fg = c.blue },
@@ -38,7 +36,7 @@ return function(c, o)
 		NonText = { fg = c.comment },
 		Question = { fg = c.blue },
 		QuickFixLine = { bg = c.surface, bold = true },
-		Search = { fg = c.fg, bg = u.blend(c.bright_cyan, c.bg, 0.3) },
+		Search = { fg = c.bright_cyan, bg = c.surface },
 		IncSearch = { fg = c.bg_dark, bg = c.bright_cyan },
 		CurSearch = { fg = c.bg_dark, bg = c.red },
 		SpecialKey = { link = "NonText" },
@@ -59,7 +57,7 @@ return function(c, o)
 		WildMenu = { bg = c.comment },
 		WinBar = { fg = c.fg_light },
 		WinBarNC = { link = "WinBar" },
-		Pmenu = { fg = c.fg_dim, bg = o.transparent and c.none or u.blend(c.bg_alt, c.bg, 0.8) },
+		Pmenu = { fg = c.fg_dim, bg = o.transparent and c.none or c.bg_alt },
 		PmenuSel = { bg = c.surface, bold = true },
 		PmenuSbar = { bg = c.surface },
 		PmenuThumb = { bg = c.comment },
@@ -67,10 +65,10 @@ return function(c, o)
 		PmenuKind = { fg = c.magenta },
 		PmenuExtra = { fg = c.comment },
 
-		DiffAdd = { bg = u.blend(c.green, c.bg, 0.18) },
-		DiffChange = { bg = u.blend(c.blue, c.bg, 0.07) },
-		DiffDelete = { bg = u.blend(c.red, c.bg, 0.18) },
-		DiffText = { bg = u.blend(c.blue, c.bg, 0.3) },
+		DiffAdd = { fg = c.green, bg = c.bg_alt },
+		DiffChange = { bg = c.bg_alt },
+		DiffDelete = { fg = c.red, bg = c.bg_alt },
+		DiffText = { fg = c.blue, bg = c.surface },
 		Added = { fg = c.green },
 		Changed = { fg = c.yellow },
 		Removed = { fg = c.red },
