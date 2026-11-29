@@ -2,6 +2,8 @@
 
 The last theme plugin you should need.
 
+<img width="1392" height="1234" alt="image" src="https://github.com/user-attachments/assets/79176485-8d83-4ad1-935b-8c6a1a636058" />
+
 Neovim themes all ship the same three things: a palette, a mapping from colors to highlight groups, and a config. themer keeps them apart, so you can keep the highlight structure you're used to and swap in any palette.
 
 - **Palettes** are [base24](https://github.com/tinted-theming/base24) (`lua/themer/palettes/*.lua`).
