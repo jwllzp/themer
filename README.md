@@ -78,6 +78,7 @@ You can't add custom highlights. The variants are deliberately opinionated.
 
 - `:ThemerCompile` rebuilds the cache and reapplies the scheme.
 - `:ThemerClearCache` deletes the cache.
+- `:ThemerRestart` clears the cache, recompiles it and restarts Neovim with `:restart` (Neovim 0.12+; on older versions it reapplies the scheme in place).
 
 The cache is rebuilt on its own whenever your config or any file in `lua/themer/` changes.
 
