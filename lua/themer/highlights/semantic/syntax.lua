@@ -1,6 +1,6 @@
 -- Xcode semantics: keyword=magenta, string=red, number=yellow, macro/preproc=orange,
 -- attribute=brown, project symbols=green, project types=bright_cyan,
--- declarations=cyan/bright_blue, system (stdlib) symbols=bright_magenta.
+-- declarations=cyan/bright_blue, system (stdlib) symbols=bright_magenta, operators=blue.
 return function(c, _)
 	return {
 		Comment = { fg = c.comment },
@@ -17,7 +17,7 @@ return function(c, _)
 		Conditional = { link = "Statement" },
 		Repeat = { link = "Statement" },
 		Label = { fg = c.magenta },
-		Operator = { fg = c.fg },
+		Operator = { fg = c.blue },
 		Keyword = { fg = c.magenta, bold = true },
 		Exception = { link = "Keyword" },
 		PreProc = { fg = c.orange },
